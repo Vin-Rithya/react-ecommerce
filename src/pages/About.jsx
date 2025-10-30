@@ -19,7 +19,7 @@ function About() {
           quaerat blanditiis culpa quidem consequatur? Lorem ipsum dolor sit
           amet consectetur adipisicing elit. Architecto aliquam ab eum! Natus
           quidem minima quasi, ipsum ab dolorum illo iste, asperiores quas
-          laudantium, sint ipsa ex nisi nobis impedit?
+          laudantium, sint ipsa ex nisi nobis?
         </p>
       </div>
     </div>
